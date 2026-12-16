@@ -11,6 +11,7 @@ To add a blog post: copy `blog-remembrance-day-2026.html` to a new file, change 
 - `events.html`: Events & community
 - `blog.html`: Blog listing (newest post first)
 - `blog-remembrance-day-2026.html`: Blog post, Remembrance Day 2026
+- `blog-truth-and-reconciliation-2026.html`: Blog post, National Day for Truth and Reconciliation 2026
 - `get-involved.html`: Membership, volunteer, donate, partner
 - `contact.html`: Contact form, map, FAQ
 

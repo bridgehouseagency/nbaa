@@ -509,3 +509,10 @@ textarea { min-height: 150px; resize: vertical; }
   .post { grid-template-columns: 1fr; }
   .post-figure--poster { position: static; max-width: 520px; }
 }
+.post-meta .tag--orange { background: #e8601c; }
+.post-feature + .post-feature { margin-top: 2rem; }
+.post-callout {
+  margin-top: 2rem; padding: 1.5rem 1.75rem; border-radius: var(--radius);
+  background: #fdf0e7; border-left: 6px solid #e8601c;
+}
+.post-callout p { font-weight: 600; color: var(--black); }
