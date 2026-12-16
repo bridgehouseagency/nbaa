@@ -13,6 +13,7 @@ To add a blog post: copy `blog-remembrance-day-2026.html` to a new file, change 
 - `blog-remembrance-day-2026.html`: Blog post, Remembrance Day 2026
 - `blog-truth-and-reconciliation-2026.html`: Blog post, National Day for Truth and Reconciliation 2026
 - `blog-international-youth-day-2026.html`: Blog post, International Youth Day 2026 (with photo gallery)
+- `blog-african-cup-of-nations-fredericton-2026.html`: Blog post, 1st African Cup of Nations Fredericton 2026
 - `get-involved.html`: Membership, volunteer, donate, partner
 - `contact.html`: Contact form, map, FAQ
 
