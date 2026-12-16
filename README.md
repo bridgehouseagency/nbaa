@@ -23,3 +23,4 @@ All colours are CSS variables at the top of `css/styles.css`.
 - Check the copy against the live nbaa.ca text. Add board names, event dates, a contact email and social links as they become available (shown as "To be announced" / "TBA" for now).
 - Connect the forms to a form service. They show a confirmation message but don't send anything yet (`js/main.js`).
 - Add real photography in `images/` where the patterned panels are.
+- `images/logo.svg` was traced from a poster. Replace it with the original logo file when available.

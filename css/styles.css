@@ -516,3 +516,6 @@ textarea { min-height: 150px; resize: vertical; }
   background: #fdf0e7; border-left: 6px solid #e8601c;
 }
 .post-callout p { font-weight: 600; color: var(--black); }
+.brand-mark { object-fit: contain; }
+.site-footer .tagline { color: var(--mustard); font-weight: 700; margin-bottom: 0.75rem; }
+.site-footer .brand-mark { background: var(--white); border-radius: 12px; padding: 5px; width: 52px; height: 52px; }
