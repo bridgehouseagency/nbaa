@@ -601,3 +601,7 @@ textarea { min-height: 150px; resize: vertical; }
 .photo-panel .visual-label { background: var(--white); color: var(--black); padding: 0.5rem 0.9rem; border-radius: 999px; font-weight: 700; font-size: 0.85rem; }
 .photo-panel-ring { bottom: auto; top: -46px; }
 @media (max-width: 640px) { .photo-panel-ring { bottom: auto; top: -32px; } }
+.photo-panel--alt { background: var(--red); }
+.photo-panel--alt::after { border-top-color: var(--red); }
+.photo-panel--alt .photo-panel-ring { background: radial-gradient(circle, var(--green) 0 44%, var(--mustard) 45% 100%); }
+.photo-panel--alt img { object-position: center 40%; }
