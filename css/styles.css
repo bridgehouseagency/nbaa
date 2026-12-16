@@ -570,3 +570,7 @@ textarea { min-height: 150px; resize: vertical; }
 .gallery--2 { grid-template-columns: repeat(2, minmax(0, 1fr)); grid-auto-rows: auto; }
 .gallery--2 .gallery-item img { aspect-ratio: 3 / 2; height: auto; }
 @media (max-width: 760px) { .gallery--2 { grid-auto-rows: auto; } }
+
+/* Contact page photo */
+.contact-photo { margin: 0; }
+.contact-photo img { width: 100%; border-radius: var(--radius); box-shadow: var(--shadow); aspect-ratio: 4 / 3.1; object-fit: cover; }
