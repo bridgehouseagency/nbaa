@@ -574,3 +574,5 @@ textarea { min-height: 150px; resize: vertical; }
 /* Contact page photo */
 .contact-photo { margin: 0; }
 .contact-photo img { width: 100%; border-radius: var(--radius); box-shadow: var(--shadow); aspect-ratio: 4 / 3.1; object-fit: cover; }
+.gallery--2 .gallery-item--wide { grid-column: 1 / -1; }
+.gallery--2 .gallery-item--wide img { aspect-ratio: 2.2 / 1; }
