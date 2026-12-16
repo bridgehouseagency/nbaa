@@ -1,0 +1,20 @@
+# NBAA — New Brunswick African Association (rebrand)
+
+Static HTML/CSS site. Open `index.html` in a browser; no build step.
+
+## Pages
+- `index.html`: Home
+- `about.html`: Story, mission, vision, values, milestones, board
+- `programs.html`: Programs & services
+- `events.html`: Events & community
+- `get-involved.html`: Membership, volunteer, donate, partner
+- `contact.html`: Contact form, map, FAQ
+
+## Brand
+Red `#c8102e` · Black `#111111` · Green `#0b7a3e` · White · Mustard accent `#e1a800`
+All colours are CSS variables at the top of `css/styles.css`.
+
+## Before launch
+- Check the copy against the live nbaa.ca text. Replace the board names, event dates, donation amounts and social links (marked as placeholders).
+- Connect the forms to a form service. They show a confirmation message but don't send anything yet (`js/main.js`).
+- Add real photography in `images/` where the patterned panels are.
