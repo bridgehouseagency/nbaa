@@ -1,12 +1,16 @@
 # NBAA — New Brunswick African Association (rebrand)
 
-Static HTML/CSS site. Open `index.html` in a browser; no build step.
+Static HTML/CSS site.
+
+To add a blog post: copy `blog-remembrance-day-2026.html` to a new file, change the text and images (put images in `images/blog/`), and add a card for it at the top of `blog.html`. Open `index.html` in a browser; no build step.
 
 ## Pages
 - `index.html`: Home
 - `about.html`: Story, mission, vision, values, milestones, board
 - `programs.html`: Programs & services
 - `events.html`: Events & community
+- `blog.html`: Blog listing (newest post first)
+- `blog-remembrance-day-2026.html`: Blog post, Remembrance Day 2026
 - `get-involved.html`: Membership, volunteer, donate, partner
 - `contact.html`: Contact form, map, FAQ
 
